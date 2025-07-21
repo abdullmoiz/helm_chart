@@ -1,0 +1,13 @@
+replicaCount: 2
+
+appName: react
+
+image:
+  repository: moizaksacr17599.azurecr.io/my-react-app
+  tag: latest
+
+containerPort: 80
+
+service:
+  type: LoadBalancer
+  port: 80
