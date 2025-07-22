@@ -1,15 +1,10 @@
 replicaCount: 2
-
 appName: react
-
 image:
   repository: moizaksacr17599.azurecr.io/my-react-app
   # tag: latest
-  tag: BUILD_ID_PLACEHOLDER
-
-
+  tag: "173"
 containerPort: 80
-
 service:
   type: LoadBalancer
   port: 80
