@@ -4,7 +4,9 @@ appName: react
 
 image:
   repository: moizaksacr17599.azurecr.io/my-react-app
-  tag: latest
+  # tag: latest
+  tag: BUILD_ID_PLACEHOLDER
+
 
 containerPort: 80
 
